@@ -1,0 +1,16 @@
+D:\University Files\9th Semester\ASP .NET\Lab Works\FitnessMealPlannerAPI\DAL\bin\Debug\DAL.dll.config
+D:\University Files\9th Semester\ASP .NET\Lab Works\FitnessMealPlannerAPI\DAL\bin\Debug\DAL.dll
+D:\University Files\9th Semester\ASP .NET\Lab Works\FitnessMealPlannerAPI\DAL\bin\Debug\DAL.pdb
+D:\University Files\9th Semester\ASP .NET\Lab Works\FitnessMealPlannerAPI\DAL\bin\Debug\EntityFramework.dll
+D:\University Files\9th Semester\ASP .NET\Lab Works\FitnessMealPlannerAPI\DAL\bin\Debug\EntityFramework.SqlServer.dll
+D:\University Files\9th Semester\ASP .NET\Lab Works\FitnessMealPlannerAPI\DAL\bin\Debug\EntityFramework.xml
+D:\University Files\9th Semester\ASP .NET\Lab Works\FitnessMealPlannerAPI\DAL\bin\Debug\EntityFramework.SqlServer.xml
+D:\University Files\9th Semester\ASP .NET\Lab Works\FitnessMealPlannerAPI\DAL\obj\Debug\DAL.csproj.AssemblyReference.cache
+D:\University Files\9th Semester\ASP .NET\Lab Works\FitnessMealPlannerAPI\DAL\obj\Debug\DAL.csproj.CoreCompileInputs.cache
+D:\University Files\9th Semester\ASP .NET\Lab Works\FitnessMealPlannerAPI\DAL\obj\Debug\DAL.csproj.Up2Date
+D:\University Files\9th Semester\ASP .NET\Lab Works\FitnessMealPlannerAPI\DAL\obj\Debug\DAL.dll
+D:\University Files\9th Semester\ASP .NET\Lab Works\FitnessMealPlannerAPI\DAL\obj\Debug\DAL.pdb
+D:\University Files\9th Semester\ASP .NET\Lab Works\FitnessMealPlannerAPI\DAL\obj\Debug\DAL.Migrations.InitialCreate.resources
+D:\University Files\9th Semester\ASP .NET\Lab Works\FitnessMealPlannerAPI\DAL\obj\Debug\DAL.csproj.GenerateResource.cache
+D:\University Files\9th Semester\ASP .NET\Lab Works\FitnessMealPlannerAPI\DAL\obj\Debug\DAL.Migrations.AddTokenTable.resources
+D:\University Files\9th Semester\ASP .NET\Lab Works\FitnessMealPlannerAPI\DAL\obj\Debug\DAL.Migrations.final.resources

@@ -1,0 +1,1322 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\University Files\\9th Semester\\ASP .NET\\Lab Works\\FitnessMealPlannerAPI\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{966167E3-5DDD-414C-BE36-3AB8F5D29DDE}|PresentationLayer\\PresentationLayer.csproj|D:\\University Files\\9th Semester\\ASP .NET\\Lab Works\\FitnessMealPlannerAPI\\presentationlayer\\controllers\\meallogcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{966167E3-5DDD-414C-BE36-3AB8F5D29DDE}|PresentationLayer\\PresentationLayer.csproj|solutionrelative:presentationlayer\\controllers\\meallogcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{966167E3-5DDD-414C-BE36-3AB8F5D29DDE}|PresentationLayer\\PresentationLayer.csproj|D:\\University Files\\9th Semester\\ASP .NET\\Lab Works\\FitnessMealPlannerAPI\\presentationlayer\\controllers\\userpreferencecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{966167E3-5DDD-414C-BE36-3AB8F5D29DDE}|PresentationLayer\\PresentationLayer.csproj|solutionrelative:presentationlayer\\controllers\\userpreferencecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{966167E3-5DDD-414C-BE36-3AB8F5D29DDE}|PresentationLayer\\PresentationLayer.csproj|D:\\University Files\\9th Semester\\ASP .NET\\Lab Works\\FitnessMealPlannerAPI\\presentationlayer\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{966167E3-5DDD-414C-BE36-3AB8F5D29DDE}|PresentationLayer\\PresentationLayer.csproj|solutionrelative:presentationlayer\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{966167E3-5DDD-414C-BE36-3AB8F5D29DDE}|PresentationLayer\\PresentationLayer.csproj|D:\\University Files\\9th Semester\\ASP .NET\\Lab Works\\FitnessMealPlannerAPI\\presentationlayer\\controllers\\remindercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{966167E3-5DDD-414C-BE36-3AB8F5D29DDE}|PresentationLayer\\PresentationLayer.csproj|solutionrelative:presentationlayer\\controllers\\remindercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{966167E3-5DDD-414C-BE36-3AB8F5D29DDE}|PresentationLayer\\PresentationLayer.csproj|D:\\University Files\\9th Semester\\ASP .NET\\Lab Works\\FitnessMealPlannerAPI\\presentationlayer\\controllers\\mealsearchcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{966167E3-5DDD-414C-BE36-3AB8F5D29DDE}|PresentationLayer\\PresentationLayer.csproj|solutionrelative:presentationlayer\\controllers\\mealsearchcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{966167E3-5DDD-414C-BE36-3AB8F5D29DDE}|PresentationLayer\\PresentationLayer.csproj|D:\\University Files\\9th Semester\\ASP .NET\\Lab Works\\FitnessMealPlannerAPI\\presentationlayer\\controllers\\mealrecommendationcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{966167E3-5DDD-414C-BE36-3AB8F5D29DDE}|PresentationLayer\\PresentationLayer.csproj|solutionrelative:presentationlayer\\controllers\\mealrecommendationcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{966167E3-5DDD-414C-BE36-3AB8F5D29DDE}|PresentationLayer\\PresentationLayer.csproj|D:\\University Files\\9th Semester\\ASP .NET\\Lab Works\\FitnessMealPlannerAPI\\presentationlayer\\controllers\\mealplangeneratorcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{966167E3-5DDD-414C-BE36-3AB8F5D29DDE}|PresentationLayer\\PresentationLayer.csproj|solutionrelative:presentationlayer\\controllers\\mealplangeneratorcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{14AB0DC6-A56F-485C-AB05-9292F030B896}|DAL\\DAL.csproj|D:\\University Files\\9th Semester\\ASP .NET\\Lab Works\\FitnessMealPlannerAPI\\dal\\repos\\mealrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{14AB0DC6-A56F-485C-AB05-9292F030B896}|DAL\\DAL.csproj|solutionrelative:dal\\repos\\mealrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{53FB3F0E-75F3-4079-B42A-E8548E2CBAE6}|BLL\\BLL.csproj|D:\\University Files\\9th Semester\\ASP .NET\\Lab Works\\FitnessMealPlannerAPI\\bll\\services\\mealservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{53FB3F0E-75F3-4079-B42A-E8548E2CBAE6}|BLL\\BLL.csproj|solutionrelative:bll\\services\\mealservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{966167E3-5DDD-414C-BE36-3AB8F5D29DDE}|PresentationLayer\\PresentationLayer.csproj|D:\\University Files\\9th Semester\\ASP .NET\\Lab Works\\FitnessMealPlannerAPI\\presentationlayer\\controllers\\mealcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{966167E3-5DDD-414C-BE36-3AB8F5D29DDE}|PresentationLayer\\PresentationLayer.csproj|solutionrelative:presentationlayer\\controllers\\mealcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{966167E3-5DDD-414C-BE36-3AB8F5D29DDE}|PresentationLayer\\PresentationLayer.csproj|D:\\University Files\\9th Semester\\ASP .NET\\Lab Works\\FitnessMealPlannerAPI\\presentationlayer\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{966167E3-5DDD-414C-BE36-3AB8F5D29DDE}|PresentationLayer\\PresentationLayer.csproj|solutionrelative:presentationlayer\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{14AB0DC6-A56F-485C-AB05-9292F030B896}|DAL\\DAL.csproj|D:\\University Files\\9th Semester\\ASP .NET\\Lab Works\\FitnessMealPlannerAPI\\dal\\interfaces\\imealrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{14AB0DC6-A56F-485C-AB05-9292F030B896}|DAL\\DAL.csproj|solutionrelative:dal\\interfaces\\imealrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{53FB3F0E-75F3-4079-B42A-E8548E2CBAE6}|BLL\\BLL.csproj|D:\\University Files\\9th Semester\\ASP .NET\\Lab Works\\FitnessMealPlannerAPI\\bll\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{53FB3F0E-75F3-4079-B42A-E8548E2CBAE6}|BLL\\BLL.csproj|solutionrelative:bll\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{53FB3F0E-75F3-4079-B42A-E8548E2CBAE6}|BLL\\BLL.csproj|D:\\University Files\\9th Semester\\ASP .NET\\Lab Works\\FitnessMealPlannerAPI\\bll\\services\\mealplangeneratorservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{53FB3F0E-75F3-4079-B42A-E8548E2CBAE6}|BLL\\BLL.csproj|solutionrelative:bll\\services\\mealplangeneratorservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{14AB0DC6-A56F-485C-AB05-9292F030B896}|DAL\\DAL.csproj|D:\\University Files\\9th Semester\\ASP .NET\\Lab Works\\FitnessMealPlannerAPI\\dal\\models\\enums.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{14AB0DC6-A56F-485C-AB05-9292F030B896}|DAL\\DAL.csproj|solutionrelative:dal\\models\\enums.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{14AB0DC6-A56F-485C-AB05-9292F030B896}|DAL\\DAL.csproj|D:\\University Files\\9th Semester\\ASP .NET\\Lab Works\\FitnessMealPlannerAPI\\dal\\repos\\userrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{14AB0DC6-A56F-485C-AB05-9292F030B896}|DAL\\DAL.csproj|solutionrelative:dal\\repos\\userrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{14AB0DC6-A56F-485C-AB05-9292F030B896}|DAL\\DAL.csproj|d:\\university files\\9th semester\\asp .net\\lab works\\fitnessmealplannerapi\\dal\\repos\\userpreferencerepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{14AB0DC6-A56F-485C-AB05-9292F030B896}|DAL\\DAL.csproj|solutionrelative:dal\\repos\\userpreferencerepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{14AB0DC6-A56F-485C-AB05-9292F030B896}|DAL\\DAL.csproj|D:\\University Files\\9th Semester\\ASP .NET\\Lab Works\\FitnessMealPlannerAPI\\dal\\repos\\usermeallogrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{14AB0DC6-A56F-485C-AB05-9292F030B896}|DAL\\DAL.csproj|solutionrelative:dal\\repos\\usermeallogrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{14AB0DC6-A56F-485C-AB05-9292F030B896}|DAL\\DAL.csproj|D:\\University Files\\9th Semester\\ASP .NET\\Lab Works\\FitnessMealPlannerAPI\\dal\\repos\\tokenrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{14AB0DC6-A56F-485C-AB05-9292F030B896}|DAL\\DAL.csproj|solutionrelative:dal\\repos\\tokenrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{14AB0DC6-A56F-485C-AB05-9292F030B896}|DAL\\DAL.csproj|D:\\University Files\\9th Semester\\ASP .NET\\Lab Works\\FitnessMealPlannerAPI\\dal\\repos\\reminderrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{14AB0DC6-A56F-485C-AB05-9292F030B896}|DAL\\DAL.csproj|solutionrelative:dal\\repos\\reminderrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{14AB0DC6-A56F-485C-AB05-9292F030B896}|DAL\\DAL.csproj|D:\\University Files\\9th Semester\\ASP .NET\\Lab Works\\FitnessMealPlannerAPI\\dal\\repos\\mealsearchrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{14AB0DC6-A56F-485C-AB05-9292F030B896}|DAL\\DAL.csproj|solutionrelative:dal\\repos\\mealsearchrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{14AB0DC6-A56F-485C-AB05-9292F030B896}|DAL\\DAL.csproj|D:\\University Files\\9th Semester\\ASP .NET\\Lab Works\\FitnessMealPlannerAPI\\dal\\repos\\mealrecommendationrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{14AB0DC6-A56F-485C-AB05-9292F030B896}|DAL\\DAL.csproj|solutionrelative:dal\\repos\\mealrecommendationrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{14AB0DC6-A56F-485C-AB05-9292F030B896}|DAL\\DAL.csproj|D:\\University Files\\9th Semester\\ASP .NET\\Lab Works\\FitnessMealPlannerAPI\\dal\\repos\\mealplangeneratorrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{14AB0DC6-A56F-485C-AB05-9292F030B896}|DAL\\DAL.csproj|solutionrelative:dal\\repos\\mealplangeneratorrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{14AB0DC6-A56F-485C-AB05-9292F030B896}|DAL\\DAL.csproj|D:\\University Files\\9th Semester\\ASP .NET\\Lab Works\\FitnessMealPlannerAPI\\dal\\repos\\mealingredientrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{14AB0DC6-A56F-485C-AB05-9292F030B896}|DAL\\DAL.csproj|solutionrelative:dal\\repos\\mealingredientrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{14AB0DC6-A56F-485C-AB05-9292F030B896}|DAL\\DAL.csproj|D:\\University Files\\9th Semester\\ASP .NET\\Lab Works\\FitnessMealPlannerAPI\\dal\\repos\\ingredientrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{14AB0DC6-A56F-485C-AB05-9292F030B896}|DAL\\DAL.csproj|solutionrelative:dal\\repos\\ingredientrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{14AB0DC6-A56F-485C-AB05-9292F030B896}|DAL\\DAL.csproj|D:\\University Files\\9th Semester\\ASP .NET\\Lab Works\\FitnessMealPlannerAPI\\dal\\interfaces\\iuserrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{14AB0DC6-A56F-485C-AB05-9292F030B896}|DAL\\DAL.csproj|solutionrelative:dal\\interfaces\\iuserrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{14AB0DC6-A56F-485C-AB05-9292F030B896}|DAL\\DAL.csproj|D:\\University Files\\9th Semester\\ASP .NET\\Lab Works\\FitnessMealPlannerAPI\\dal\\interfaces\\iuserpreferencerepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{14AB0DC6-A56F-485C-AB05-9292F030B896}|DAL\\DAL.csproj|solutionrelative:dal\\interfaces\\iuserpreferencerepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{14AB0DC6-A56F-485C-AB05-9292F030B896}|DAL\\DAL.csproj|D:\\University Files\\9th Semester\\ASP .NET\\Lab Works\\FitnessMealPlannerAPI\\dal\\interfaces\\iusermeallogrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{14AB0DC6-A56F-485C-AB05-9292F030B896}|DAL\\DAL.csproj|solutionrelative:dal\\interfaces\\iusermeallogrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{14AB0DC6-A56F-485C-AB05-9292F030B896}|DAL\\DAL.csproj|D:\\University Files\\9th Semester\\ASP .NET\\Lab Works\\FitnessMealPlannerAPI\\dal\\interfaces\\irepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{14AB0DC6-A56F-485C-AB05-9292F030B896}|DAL\\DAL.csproj|solutionrelative:dal\\interfaces\\irepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{14AB0DC6-A56F-485C-AB05-9292F030B896}|DAL\\DAL.csproj|D:\\University Files\\9th Semester\\ASP .NET\\Lab Works\\FitnessMealPlannerAPI\\dal\\interfaces\\ireminderrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{14AB0DC6-A56F-485C-AB05-9292F030B896}|DAL\\DAL.csproj|solutionrelative:dal\\interfaces\\ireminderrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{14AB0DC6-A56F-485C-AB05-9292F030B896}|DAL\\DAL.csproj|D:\\University Files\\9th Semester\\ASP .NET\\Lab Works\\FitnessMealPlannerAPI\\dal\\interfaces\\imealsearchrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{14AB0DC6-A56F-485C-AB05-9292F030B896}|DAL\\DAL.csproj|solutionrelative:dal\\interfaces\\imealsearchrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{14AB0DC6-A56F-485C-AB05-9292F030B896}|DAL\\DAL.csproj|D:\\University Files\\9th Semester\\ASP .NET\\Lab Works\\FitnessMealPlannerAPI\\dal\\interfaces\\imealrecommendationrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{14AB0DC6-A56F-485C-AB05-9292F030B896}|DAL\\DAL.csproj|solutionrelative:dal\\interfaces\\imealrecommendationrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{14AB0DC6-A56F-485C-AB05-9292F030B896}|DAL\\DAL.csproj|D:\\University Files\\9th Semester\\ASP .NET\\Lab Works\\FitnessMealPlannerAPI\\dal\\interfaces\\imealplanrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{14AB0DC6-A56F-485C-AB05-9292F030B896}|DAL\\DAL.csproj|solutionrelative:dal\\interfaces\\imealplanrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{14AB0DC6-A56F-485C-AB05-9292F030B896}|DAL\\DAL.csproj|D:\\University Files\\9th Semester\\ASP .NET\\Lab Works\\FitnessMealPlannerAPI\\dal\\interfaces\\imealplangeneratorrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{14AB0DC6-A56F-485C-AB05-9292F030B896}|DAL\\DAL.csproj|solutionrelative:dal\\interfaces\\imealplangeneratorrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{14AB0DC6-A56F-485C-AB05-9292F030B896}|DAL\\DAL.csproj|D:\\University Files\\9th Semester\\ASP .NET\\Lab Works\\FitnessMealPlannerAPI\\dal\\interfaces\\iauth.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{14AB0DC6-A56F-485C-AB05-9292F030B896}|DAL\\DAL.csproj|solutionrelative:dal\\interfaces\\iauth.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{53FB3F0E-75F3-4079-B42A-E8548E2CBAE6}|BLL\\BLL.csproj|D:\\University Files\\9th Semester\\ASP .NET\\Lab Works\\FitnessMealPlannerAPI\\bll\\services\\meallogservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{53FB3F0E-75F3-4079-B42A-E8548E2CBAE6}|BLL\\BLL.csproj|solutionrelative:bll\\services\\meallogservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{53FB3F0E-75F3-4079-B42A-E8548E2CBAE6}|BLL\\BLL.csproj|D:\\University Files\\9th Semester\\ASP .NET\\Lab Works\\FitnessMealPlannerAPI\\bll\\helper\\mapperhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{53FB3F0E-75F3-4079-B42A-E8548E2CBAE6}|BLL\\BLL.csproj|solutionrelative:bll\\helper\\mapperhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{53FB3F0E-75F3-4079-B42A-E8548E2CBAE6}|BLL\\BLL.csproj|D:\\University Files\\9th Semester\\ASP .NET\\Lab Works\\FitnessMealPlannerAPI\\bll\\helper\\hashpasshelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{53FB3F0E-75F3-4079-B42A-E8548E2CBAE6}|BLL\\BLL.csproj|solutionrelative:bll\\helper\\hashpasshelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{53FB3F0E-75F3-4079-B42A-E8548E2CBAE6}|BLL\\BLL.csproj|D:\\University Files\\9th Semester\\ASP .NET\\Lab Works\\FitnessMealPlannerAPI\\bll\\dtos\\userpreferencedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{53FB3F0E-75F3-4079-B42A-E8548E2CBAE6}|BLL\\BLL.csproj|solutionrelative:bll\\dtos\\userpreferencedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{53FB3F0E-75F3-4079-B42A-E8548E2CBAE6}|BLL\\BLL.csproj|D:\\University Files\\9th Semester\\ASP .NET\\Lab Works\\FitnessMealPlannerAPI\\bll\\dtos\\usermeallogdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{53FB3F0E-75F3-4079-B42A-E8548E2CBAE6}|BLL\\BLL.csproj|solutionrelative:bll\\dtos\\usermeallogdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{53FB3F0E-75F3-4079-B42A-E8548E2CBAE6}|BLL\\BLL.csproj|D:\\University Files\\9th Semester\\ASP .NET\\Lab Works\\FitnessMealPlannerAPI\\bll\\dtos\\userdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{53FB3F0E-75F3-4079-B42A-E8548E2CBAE6}|BLL\\BLL.csproj|solutionrelative:bll\\dtos\\userdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{53FB3F0E-75F3-4079-B42A-E8548E2CBAE6}|BLL\\BLL.csproj|D:\\University Files\\9th Semester\\ASP .NET\\Lab Works\\FitnessMealPlannerAPI\\bll\\dtos\\tokendto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{53FB3F0E-75F3-4079-B42A-E8548E2CBAE6}|BLL\\BLL.csproj|solutionrelative:bll\\dtos\\tokendto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{53FB3F0E-75F3-4079-B42A-E8548E2CBAE6}|BLL\\BLL.csproj|D:\\University Files\\9th Semester\\ASP .NET\\Lab Works\\FitnessMealPlannerAPI\\bll\\dtos\\reminderdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{53FB3F0E-75F3-4079-B42A-E8548E2CBAE6}|BLL\\BLL.csproj|solutionrelative:bll\\dtos\\reminderdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{53FB3F0E-75F3-4079-B42A-E8548E2CBAE6}|BLL\\BLL.csproj|D:\\University Files\\9th Semester\\ASP .NET\\Lab Works\\FitnessMealPlannerAPI\\bll\\dtos\\mealrecommendationdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{53FB3F0E-75F3-4079-B42A-E8548E2CBAE6}|BLL\\BLL.csproj|solutionrelative:bll\\dtos\\mealrecommendationdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{53FB3F0E-75F3-4079-B42A-E8548E2CBAE6}|BLL\\BLL.csproj|D:\\University Files\\9th Semester\\ASP .NET\\Lab Works\\FitnessMealPlannerAPI\\bll\\dtos\\mealplanitemdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{53FB3F0E-75F3-4079-B42A-E8548E2CBAE6}|BLL\\BLL.csproj|solutionrelative:bll\\dtos\\mealplanitemdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{53FB3F0E-75F3-4079-B42A-E8548E2CBAE6}|BLL\\BLL.csproj|D:\\University Files\\9th Semester\\ASP .NET\\Lab Works\\FitnessMealPlannerAPI\\bll\\dtos\\mealdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{53FB3F0E-75F3-4079-B42A-E8548E2CBAE6}|BLL\\BLL.csproj|solutionrelative:bll\\dtos\\mealdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{53FB3F0E-75F3-4079-B42A-E8548E2CBAE6}|BLL\\BLL.csproj|D:\\University Files\\9th Semester\\ASP .NET\\Lab Works\\FitnessMealPlannerAPI\\bll\\dtos\\mealplandto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{53FB3F0E-75F3-4079-B42A-E8548E2CBAE6}|BLL\\BLL.csproj|solutionrelative:bll\\dtos\\mealplandto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{53FB3F0E-75F3-4079-B42A-E8548E2CBAE6}|BLL\\BLL.csproj|D:\\University Files\\9th Semester\\ASP .NET\\Lab Works\\FitnessMealPlannerAPI\\bll\\dtos\\ingredientdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{53FB3F0E-75F3-4079-B42A-E8548E2CBAE6}|BLL\\BLL.csproj|solutionrelative:bll\\dtos\\ingredientdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{53FB3F0E-75F3-4079-B42A-E8548E2CBAE6}|BLL\\BLL.csproj|D:\\University Files\\9th Semester\\ASP .NET\\Lab Works\\FitnessMealPlannerAPI\\bll\\dtos\\generatedmealplandto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{53FB3F0E-75F3-4079-B42A-E8548E2CBAE6}|BLL\\BLL.csproj|solutionrelative:bll\\dtos\\generatedmealplandto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{53FB3F0E-75F3-4079-B42A-E8548E2CBAE6}|BLL\\BLL.csproj|D:\\University Files\\9th Semester\\ASP .NET\\Lab Works\\FitnessMealPlannerAPI\\bll\\dtos\\dailysummarydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{53FB3F0E-75F3-4079-B42A-E8548E2CBAE6}|BLL\\BLL.csproj|solutionrelative:bll\\dtos\\dailysummarydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{53FB3F0E-75F3-4079-B42A-E8548E2CBAE6}|BLL\\BLL.csproj|D:\\University Files\\9th Semester\\ASP .NET\\Lab Works\\FitnessMealPlannerAPI\\bll\\services\\userpreferenceservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{53FB3F0E-75F3-4079-B42A-E8548E2CBAE6}|BLL\\BLL.csproj|solutionrelative:bll\\services\\userpreferenceservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{53FB3F0E-75F3-4079-B42A-E8548E2CBAE6}|BLL\\BLL.csproj|D:\\University Files\\9th Semester\\ASP .NET\\Lab Works\\FitnessMealPlannerAPI\\bll\\services\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{53FB3F0E-75F3-4079-B42A-E8548E2CBAE6}|BLL\\BLL.csproj|solutionrelative:bll\\services\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{14AB0DC6-A56F-485C-AB05-9292F030B896}|DAL\\DAL.csproj|D:\\University Files\\9th Semester\\ASP .NET\\Lab Works\\FitnessMealPlannerAPI\\dal\\dataaccessfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{14AB0DC6-A56F-485C-AB05-9292F030B896}|DAL\\DAL.csproj|solutionrelative:dal\\dataaccessfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{53FB3F0E-75F3-4079-B42A-E8548E2CBAE6}|BLL\\BLL.csproj|D:\\University Files\\9th Semester\\ASP .NET\\Lab Works\\FitnessMealPlannerAPI\\bll\\services\\mealrecommendationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{53FB3F0E-75F3-4079-B42A-E8548E2CBAE6}|BLL\\BLL.csproj|solutionrelative:bll\\services\\mealrecommendationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{53FB3F0E-75F3-4079-B42A-E8548E2CBAE6}|BLL\\BLL.csproj|D:\\University Files\\9th Semester\\ASP .NET\\Lab Works\\FitnessMealPlannerAPI\\bll\\services\\mealsearchservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{53FB3F0E-75F3-4079-B42A-E8548E2CBAE6}|BLL\\BLL.csproj|solutionrelative:bll\\services\\mealsearchservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{53FB3F0E-75F3-4079-B42A-E8548E2CBAE6}|BLL\\BLL.csproj|D:\\University Files\\9th Semester\\ASP .NET\\Lab Works\\FitnessMealPlannerAPI\\bll\\services\\reminderservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{53FB3F0E-75F3-4079-B42A-E8548E2CBAE6}|BLL\\BLL.csproj|solutionrelative:bll\\services\\reminderservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{14AB0DC6-A56F-485C-AB05-9292F030B896}|DAL\\DAL.csproj|D:\\University Files\\9th Semester\\ASP .NET\\Lab Works\\FitnessMealPlannerAPI\\dal\\packages.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{14AB0DC6-A56F-485C-AB05-9292F030B896}|DAL\\DAL.csproj|solutionrelative:dal\\packages.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{14AB0DC6-A56F-485C-AB05-9292F030B896}|DAL\\DAL.csproj|D:\\University Files\\9th Semester\\ASP .NET\\Lab Works\\FitnessMealPlannerAPI\\dal\\models\\reminder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{14AB0DC6-A56F-485C-AB05-9292F030B896}|DAL\\DAL.csproj|solutionrelative:dal\\models\\reminder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{14AB0DC6-A56F-485C-AB05-9292F030B896}|DAL\\DAL.csproj|D:\\University Files\\9th Semester\\ASP .NET\\Lab Works\\FitnessMealPlannerAPI\\dal\\models\\usermeallog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{14AB0DC6-A56F-485C-AB05-9292F030B896}|DAL\\DAL.csproj|solutionrelative:dal\\models\\usermeallog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{53FB3F0E-75F3-4079-B42A-E8548E2CBAE6}|BLL\\BLL.csproj|D:\\University Files\\9th Semester\\ASP .NET\\Lab Works\\FitnessMealPlannerAPI\\bll\\services\\tokenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{53FB3F0E-75F3-4079-B42A-E8548E2CBAE6}|BLL\\BLL.csproj|solutionrelative:bll\\services\\tokenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{966167E3-5DDD-414C-BE36-3AB8F5D29DDE}|PresentationLayer\\PresentationLayer.csproj|D:\\University Files\\9th Semester\\ASP .NET\\Lab Works\\FitnessMealPlannerAPI\\presentationlayer\\authcheck\\logged.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{966167E3-5DDD-414C-BE36-3AB8F5D29DDE}|PresentationLayer\\PresentationLayer.csproj|solutionrelative:presentationlayer\\authcheck\\logged.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{966167E3-5DDD-414C-BE36-3AB8F5D29DDE}|PresentationLayer\\PresentationLayer.csproj|D:\\University Files\\9th Semester\\ASP .NET\\Lab Works\\FitnessMealPlannerAPI\\presentationlayer\\models\\login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{966167E3-5DDD-414C-BE36-3AB8F5D29DDE}|PresentationLayer\\PresentationLayer.csproj|solutionrelative:presentationlayer\\models\\login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{966167E3-5DDD-414C-BE36-3AB8F5D29DDE}|PresentationLayer\\PresentationLayer.csproj|D:\\University Files\\9th Semester\\ASP .NET\\Lab Works\\FitnessMealPlannerAPI\\presentationlayer\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{966167E3-5DDD-414C-BE36-3AB8F5D29DDE}|PresentationLayer\\PresentationLayer.csproj|solutionrelative:presentationlayer\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{14AB0DC6-A56F-485C-AB05-9292F030B896}|DAL\\DAL.csproj|D:\\University Files\\9th Semester\\ASP .NET\\Lab Works\\FitnessMealPlannerAPI\\dal\\models\\mealplannerdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{14AB0DC6-A56F-485C-AB05-9292F030B896}|DAL\\DAL.csproj|solutionrelative:dal\\models\\mealplannerdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{14AB0DC6-A56F-485C-AB05-9292F030B896}|DAL\\DAL.csproj|D:\\University Files\\9th Semester\\ASP .NET\\Lab Works\\FitnessMealPlannerAPI\\dal\\models\\userpreference.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{14AB0DC6-A56F-485C-AB05-9292F030B896}|DAL\\DAL.csproj|solutionrelative:dal\\models\\userpreference.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{14AB0DC6-A56F-485C-AB05-9292F030B896}|DAL\\DAL.csproj|D:\\University Files\\9th Semester\\ASP .NET\\Lab Works\\FitnessMealPlannerAPI\\dal\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{14AB0DC6-A56F-485C-AB05-9292F030B896}|DAL\\DAL.csproj|solutionrelative:dal\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{14AB0DC6-A56F-485C-AB05-9292F030B896}|DAL\\DAL.csproj|D:\\University Files\\9th Semester\\ASP .NET\\Lab Works\\FitnessMealPlannerAPI\\dal\\models\\token.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{14AB0DC6-A56F-485C-AB05-9292F030B896}|DAL\\DAL.csproj|solutionrelative:dal\\models\\token.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{14AB0DC6-A56F-485C-AB05-9292F030B896}|DAL\\DAL.csproj|D:\\University Files\\9th Semester\\ASP .NET\\Lab Works\\FitnessMealPlannerAPI\\dal\\models\\mealplanitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{14AB0DC6-A56F-485C-AB05-9292F030B896}|DAL\\DAL.csproj|solutionrelative:dal\\models\\mealplanitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{14AB0DC6-A56F-485C-AB05-9292F030B896}|DAL\\DAL.csproj|D:\\University Files\\9th Semester\\ASP .NET\\Lab Works\\FitnessMealPlannerAPI\\dal\\models\\mealplan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{14AB0DC6-A56F-485C-AB05-9292F030B896}|DAL\\DAL.csproj|solutionrelative:dal\\models\\mealplan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{14AB0DC6-A56F-485C-AB05-9292F030B896}|DAL\\DAL.csproj|D:\\University Files\\9th Semester\\ASP .NET\\Lab Works\\FitnessMealPlannerAPI\\dal\\models\\mealingredient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{14AB0DC6-A56F-485C-AB05-9292F030B896}|DAL\\DAL.csproj|solutionrelative:dal\\models\\mealingredient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{14AB0DC6-A56F-485C-AB05-9292F030B896}|DAL\\DAL.csproj|D:\\University Files\\9th Semester\\ASP .NET\\Lab Works\\FitnessMealPlannerAPI\\dal\\models\\meal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{14AB0DC6-A56F-485C-AB05-9292F030B896}|DAL\\DAL.csproj|solutionrelative:dal\\models\\meal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{14AB0DC6-A56F-485C-AB05-9292F030B896}|DAL\\DAL.csproj|D:\\University Files\\9th Semester\\ASP .NET\\Lab Works\\FitnessMealPlannerAPI\\dal\\models\\ingredient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{14AB0DC6-A56F-485C-AB05-9292F030B896}|DAL\\DAL.csproj|solutionrelative:dal\\models\\ingredient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{14AB0DC6-A56F-485C-AB05-9292F030B896}|DAL\\DAL.csproj|D:\\University Files\\9th Semester\\ASP .NET\\Lab Works\\FitnessMealPlannerAPI\\dal\\migrations\\202510111148147_final.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{14AB0DC6-A56F-485C-AB05-9292F030B896}|DAL\\DAL.csproj|solutionrelative:dal\\migrations\\202510111148147_final.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{14AB0DC6-A56F-485C-AB05-9292F030B896}|DAL\\DAL.csproj|D:\\University Files\\9th Semester\\ASP .NET\\Lab Works\\FitnessMealPlannerAPI\\dal\\migrations\\202510091543058_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{14AB0DC6-A56F-485C-AB05-9292F030B896}|DAL\\DAL.csproj|solutionrelative:dal\\migrations\\202510091543058_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{14AB0DC6-A56F-485C-AB05-9292F030B896}|DAL\\DAL.csproj|D:\\University Files\\9th Semester\\ASP .NET\\Lab Works\\FitnessMealPlannerAPI\\dal\\migrations\\configuration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{14AB0DC6-A56F-485C-AB05-9292F030B896}|DAL\\DAL.csproj|solutionrelative:dal\\migrations\\configuration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{14AB0DC6-A56F-485C-AB05-9292F030B896}|DAL\\DAL.csproj|D:\\University Files\\9th Semester\\ASP .NET\\Lab Works\\FitnessMealPlannerAPI\\dal\\migrations\\202510101224555_addtokentable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{14AB0DC6-A56F-485C-AB05-9292F030B896}|DAL\\DAL.csproj|solutionrelative:dal\\migrations\\202510101224555_addtokentable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{53FB3F0E-75F3-4079-B42A-E8548E2CBAE6}|BLL\\BLL.csproj|D:\\University Files\\9th Semester\\ASP .NET\\Lab Works\\FitnessMealPlannerAPI\\bll\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{53FB3F0E-75F3-4079-B42A-E8548E2CBAE6}|BLL\\BLL.csproj|solutionrelative:bll\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{14AB0DC6-A56F-485C-AB05-9292F030B896}|DAL\\DAL.csproj|D:\\University Files\\9th Semester\\ASP .NET\\Lab Works\\FitnessMealPlannerAPI\\dal\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{14AB0DC6-A56F-485C-AB05-9292F030B896}|DAL\\DAL.csproj|solutionrelative:dal\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ReminderController.cs",
+              "DocumentMoniker": "D:\\University Files\\9th Semester\\ASP .NET\\Lab Works\\FitnessMealPlannerAPI\\PresentationLayer\\Controllers\\ReminderController.cs",
+              "RelativeDocumentMoniker": "PresentationLayer\\Controllers\\ReminderController.cs",
+              "ToolTip": "D:\\University Files\\9th Semester\\ASP .NET\\Lab Works\\FitnessMealPlannerAPI\\PresentationLayer\\Controllers\\ReminderController.cs",
+              "RelativeToolTip": "PresentationLayer\\Controllers\\ReminderController.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAqwBwAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-09T13:22:49.409Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "UserController.cs",
+              "DocumentMoniker": "D:\\University Files\\9th Semester\\ASP .NET\\Lab Works\\FitnessMealPlannerAPI\\PresentationLayer\\Controllers\\UserController.cs",
+              "RelativeDocumentMoniker": "PresentationLayer\\Controllers\\UserController.cs",
+              "ToolTip": "D:\\University Files\\9th Semester\\ASP .NET\\Lab Works\\FitnessMealPlannerAPI\\PresentationLayer\\Controllers\\UserController.cs",
+              "RelativeToolTip": "PresentationLayer\\Controllers\\UserController.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAFMAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-11T08:35:23.448Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "UserPreferenceController.cs",
+              "DocumentMoniker": "D:\\University Files\\9th Semester\\ASP .NET\\Lab Works\\FitnessMealPlannerAPI\\PresentationLayer\\Controllers\\UserPreferenceController.cs",
+              "RelativeDocumentMoniker": "PresentationLayer\\Controllers\\UserPreferenceController.cs",
+              "ToolTip": "D:\\University Files\\9th Semester\\ASP .NET\\Lab Works\\FitnessMealPlannerAPI\\PresentationLayer\\Controllers\\UserPreferenceController.cs*",
+              "RelativeToolTip": "PresentationLayer\\Controllers\\UserPreferenceController.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-11T11:29:52.334Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MealLogController.cs",
+              "DocumentMoniker": "D:\\University Files\\9th Semester\\ASP .NET\\Lab Works\\FitnessMealPlannerAPI\\PresentationLayer\\Controllers\\MealLogController.cs",
+              "RelativeDocumentMoniker": "PresentationLayer\\Controllers\\MealLogController.cs",
+              "ToolTip": "D:\\University Files\\9th Semester\\ASP .NET\\Lab Works\\FitnessMealPlannerAPI\\PresentationLayer\\Controllers\\MealLogController.cs*",
+              "RelativeToolTip": "PresentationLayer\\Controllers\\MealLogController.cs*",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAAD0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-09T09:00:47.891Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "MealSearchController.cs",
+              "DocumentMoniker": "D:\\University Files\\9th Semester\\ASP .NET\\Lab Works\\FitnessMealPlannerAPI\\PresentationLayer\\Controllers\\MealSearchController.cs",
+              "RelativeDocumentMoniker": "PresentationLayer\\Controllers\\MealSearchController.cs",
+              "ToolTip": "D:\\University Files\\9th Semester\\ASP .NET\\Lab Works\\FitnessMealPlannerAPI\\PresentationLayer\\Controllers\\MealSearchController.cs",
+              "RelativeToolTip": "PresentationLayer\\Controllers\\MealSearchController.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAIwDEAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-08T16:20:06.371Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "MealRecommendationController.cs",
+              "DocumentMoniker": "D:\\University Files\\9th Semester\\ASP .NET\\Lab Works\\FitnessMealPlannerAPI\\PresentationLayer\\Controllers\\MealRecommendationController.cs",
+              "RelativeDocumentMoniker": "PresentationLayer\\Controllers\\MealRecommendationController.cs",
+              "ToolTip": "D:\\University Files\\9th Semester\\ASP .NET\\Lab Works\\FitnessMealPlannerAPI\\PresentationLayer\\Controllers\\MealRecommendationController.cs",
+              "RelativeToolTip": "PresentationLayer\\Controllers\\MealRecommendationController.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAAYwBUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-09T06:23:51.781Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "MealPlanGeneratorController.cs",
+              "DocumentMoniker": "D:\\University Files\\9th Semester\\ASP .NET\\Lab Works\\FitnessMealPlannerAPI\\PresentationLayer\\Controllers\\MealPlanGeneratorController.cs",
+              "RelativeDocumentMoniker": "PresentationLayer\\Controllers\\MealPlanGeneratorController.cs",
+              "ToolTip": "D:\\University Files\\9th Semester\\ASP .NET\\Lab Works\\FitnessMealPlannerAPI\\PresentationLayer\\Controllers\\MealPlanGeneratorController.cs",
+              "RelativeToolTip": "PresentationLayer\\Controllers\\MealPlanGeneratorController.cs",
+              "ViewState": "AgIAACgAAAAAAAAAAAAYwDEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-09T19:54:09.55Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "MealRepo.cs",
+              "DocumentMoniker": "D:\\University Files\\9th Semester\\ASP .NET\\Lab Works\\FitnessMealPlannerAPI\\DAL\\Repos\\MealRepo.cs",
+              "RelativeDocumentMoniker": "DAL\\Repos\\MealRepo.cs",
+              "ToolTip": "D:\\University Files\\9th Semester\\ASP .NET\\Lab Works\\FitnessMealPlannerAPI\\DAL\\Repos\\MealRepo.cs",
+              "RelativeToolTip": "DAL\\Repos\\MealRepo.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAxwBkAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-08T12:11:55.732Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "MealService.cs",
+              "DocumentMoniker": "D:\\University Files\\9th Semester\\ASP .NET\\Lab Works\\FitnessMealPlannerAPI\\BLL\\Services\\MealService.cs",
+              "RelativeDocumentMoniker": "BLL\\Services\\MealService.cs",
+              "ToolTip": "D:\\University Files\\9th Semester\\ASP .NET\\Lab Works\\FitnessMealPlannerAPI\\BLL\\Services\\MealService.cs",
+              "RelativeToolTip": "BLL\\Services\\MealService.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAIwBoAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-11T06:56:33.099Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "MealController.cs",
+              "DocumentMoniker": "D:\\University Files\\9th Semester\\ASP .NET\\Lab Works\\FitnessMealPlannerAPI\\PresentationLayer\\Controllers\\MealController.cs",
+              "RelativeDocumentMoniker": "PresentationLayer\\Controllers\\MealController.cs",
+              "ToolTip": "D:\\University Files\\9th Semester\\ASP .NET\\Lab Works\\FitnessMealPlannerAPI\\PresentationLayer\\Controllers\\MealController.cs",
+              "RelativeToolTip": "PresentationLayer\\Controllers\\MealController.cs",
+              "ViewState": "AgIAAEwAAAAAAAAAAAAuwBsAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-11T07:01:12.247Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "D:\\University Files\\9th Semester\\ASP .NET\\Lab Works\\FitnessMealPlannerAPI\\PresentationLayer\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "PresentationLayer\\Controllers\\AuthController.cs",
+              "ToolTip": "D:\\University Files\\9th Semester\\ASP .NET\\Lab Works\\FitnessMealPlannerAPI\\PresentationLayer\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "PresentationLayer\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAYwBYAAAB5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-10T12:34:29.469Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "MealPlanGeneratorService.cs",
+              "DocumentMoniker": "D:\\University Files\\9th Semester\\ASP .NET\\Lab Works\\FitnessMealPlannerAPI\\BLL\\Services\\MealPlanGeneratorService.cs",
+              "RelativeDocumentMoniker": "BLL\\Services\\MealPlanGeneratorService.cs",
+              "ToolTip": "D:\\University Files\\9th Semester\\ASP .NET\\Lab Works\\FitnessMealPlannerAPI\\BLL\\Services\\MealPlanGeneratorService.cs",
+              "RelativeToolTip": "BLL\\Services\\MealPlanGeneratorService.cs",
+              "ViewState": "AgIAAGQAAAAAAAAAAAAYwD8AAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-09T16:24:27.581Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "IMealRepo.cs",
+              "DocumentMoniker": "D:\\University Files\\9th Semester\\ASP .NET\\Lab Works\\FitnessMealPlannerAPI\\DAL\\Interfaces\\IMealRepo.cs",
+              "RelativeDocumentMoniker": "DAL\\Interfaces\\IMealRepo.cs",
+              "ToolTip": "D:\\University Files\\9th Semester\\ASP .NET\\Lab Works\\FitnessMealPlannerAPI\\DAL\\Interfaces\\IMealRepo.cs",
+              "RelativeToolTip": "DAL\\Interfaces\\IMealRepo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-08T13:11:22.802Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "AuthService.cs",
+              "DocumentMoniker": "D:\\University Files\\9th Semester\\ASP .NET\\Lab Works\\FitnessMealPlannerAPI\\BLL\\Services\\AuthService.cs",
+              "RelativeDocumentMoniker": "BLL\\Services\\AuthService.cs",
+              "ToolTip": "D:\\University Files\\9th Semester\\ASP .NET\\Lab Works\\FitnessMealPlannerAPI\\BLL\\Services\\AuthService.cs",
+              "RelativeToolTip": "BLL\\Services\\AuthService.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAoAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-10T12:30:17.579Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "UserMealLogRepo.cs",
+              "DocumentMoniker": "D:\\University Files\\9th Semester\\ASP .NET\\Lab Works\\FitnessMealPlannerAPI\\DAL\\Repos\\UserMealLogRepo.cs",
+              "RelativeDocumentMoniker": "DAL\\Repos\\UserMealLogRepo.cs",
+              "ToolTip": "D:\\University Files\\9th Semester\\ASP .NET\\Lab Works\\FitnessMealPlannerAPI\\DAL\\Repos\\UserMealLogRepo.cs",
+              "RelativeToolTip": "DAL\\Repos\\UserMealLogRepo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAH4AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-09T08:07:24.183Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "UserRepo.cs",
+              "DocumentMoniker": "D:\\University Files\\9th Semester\\ASP .NET\\Lab Works\\FitnessMealPlannerAPI\\DAL\\Repos\\UserRepo.cs",
+              "RelativeDocumentMoniker": "DAL\\Repos\\UserRepo.cs",
+              "ToolTip": "D:\\University Files\\9th Semester\\ASP .NET\\Lab Works\\FitnessMealPlannerAPI\\DAL\\Repos\\UserRepo.cs",
+              "RelativeToolTip": "DAL\\Repos\\UserRepo.cs",
+              "ViewState": "AgIAACsAAAAAAAAAAAAuwBEAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-08T10:43:37.873Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "UserPreferenceRepo.cs",
+              "DocumentMoniker": "D:\\University Files\\9th Semester\\ASP .NET\\Lab Works\\FitnessMealPlannerAPI\\DAL\\Repos\\UserPreferenceRepo.cs",
+              "RelativeDocumentMoniker": "DAL\\Repos\\UserPreferenceRepo.cs",
+              "ToolTip": "D:\\University Files\\9th Semester\\ASP .NET\\Lab Works\\FitnessMealPlannerAPI\\DAL\\Repos\\UserPreferenceRepo.cs",
+              "RelativeToolTip": "DAL\\Repos\\UserPreferenceRepo.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAiwBgAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-11T11:27:44.636Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Enums.cs",
+              "DocumentMoniker": "D:\\University Files\\9th Semester\\ASP .NET\\Lab Works\\FitnessMealPlannerAPI\\DAL\\Models\\Enums.cs",
+              "RelativeDocumentMoniker": "DAL\\Models\\Enums.cs",
+              "ToolTip": "D:\\University Files\\9th Semester\\ASP .NET\\Lab Works\\FitnessMealPlannerAPI\\DAL\\Models\\Enums.cs",
+              "RelativeToolTip": "DAL\\Models\\Enums.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-24T18:56:43.731Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "MealRecommendationRepo.cs",
+              "DocumentMoniker": "D:\\University Files\\9th Semester\\ASP .NET\\Lab Works\\FitnessMealPlannerAPI\\DAL\\Repos\\MealRecommendationRepo.cs",
+              "RelativeDocumentMoniker": "DAL\\Repos\\MealRecommendationRepo.cs",
+              "ToolTip": "D:\\University Files\\9th Semester\\ASP .NET\\Lab Works\\FitnessMealPlannerAPI\\DAL\\Repos\\MealRecommendationRepo.cs",
+              "RelativeToolTip": "DAL\\Repos\\MealRecommendationRepo.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAIwB8AAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-09T05:06:49.222Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "ReminderRepo.cs",
+              "DocumentMoniker": "D:\\University Files\\9th Semester\\ASP .NET\\Lab Works\\FitnessMealPlannerAPI\\DAL\\Repos\\ReminderRepo.cs",
+              "RelativeDocumentMoniker": "DAL\\Repos\\ReminderRepo.cs",
+              "ToolTip": "D:\\University Files\\9th Semester\\ASP .NET\\Lab Works\\FitnessMealPlannerAPI\\DAL\\Repos\\ReminderRepo.cs",
+              "RelativeToolTip": "DAL\\Repos\\ReminderRepo.cs",
+              "ViewState": "AgIAAEwAAAAAAAAAAAAkwFoAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-09T13:12:58.975Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "MealSearchRepo.cs",
+              "DocumentMoniker": "D:\\University Files\\9th Semester\\ASP .NET\\Lab Works\\FitnessMealPlannerAPI\\DAL\\Repos\\MealSearchRepo.cs",
+              "RelativeDocumentMoniker": "DAL\\Repos\\MealSearchRepo.cs",
+              "ToolTip": "D:\\University Files\\9th Semester\\ASP .NET\\Lab Works\\FitnessMealPlannerAPI\\DAL\\Repos\\MealSearchRepo.cs",
+              "RelativeToolTip": "DAL\\Repos\\MealSearchRepo.cs",
+              "ViewState": "AgIAACMAAAAAAAAAAAAowAwAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-08T13:36:24.593Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "TokenRepo.cs",
+              "DocumentMoniker": "D:\\University Files\\9th Semester\\ASP .NET\\Lab Works\\FitnessMealPlannerAPI\\DAL\\Repos\\TokenRepo.cs",
+              "RelativeDocumentMoniker": "DAL\\Repos\\TokenRepo.cs",
+              "ToolTip": "D:\\University Files\\9th Semester\\ASP .NET\\Lab Works\\FitnessMealPlannerAPI\\DAL\\Repos\\TokenRepo.cs",
+              "RelativeToolTip": "DAL\\Repos\\TokenRepo.cs",
+              "ViewState": "AgIAACUAAAAAAAAAAAAuwC0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-10T12:17:47.36Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "MealPlanGeneratorRepo.cs",
+              "DocumentMoniker": "D:\\University Files\\9th Semester\\ASP .NET\\Lab Works\\FitnessMealPlannerAPI\\DAL\\Repos\\MealPlanGeneratorRepo.cs",
+              "RelativeDocumentMoniker": "DAL\\Repos\\MealPlanGeneratorRepo.cs",
+              "ToolTip": "D:\\University Files\\9th Semester\\ASP .NET\\Lab Works\\FitnessMealPlannerAPI\\DAL\\Repos\\MealPlanGeneratorRepo.cs",
+              "RelativeToolTip": "DAL\\Repos\\MealPlanGeneratorRepo.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABUAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-09T16:19:57.92Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "MealIngredientRepo.cs",
+              "DocumentMoniker": "D:\\University Files\\9th Semester\\ASP .NET\\Lab Works\\FitnessMealPlannerAPI\\DAL\\Repos\\MealIngredientRepo.cs",
+              "RelativeDocumentMoniker": "DAL\\Repos\\MealIngredientRepo.cs",
+              "ToolTip": "D:\\University Files\\9th Semester\\ASP .NET\\Lab Works\\FitnessMealPlannerAPI\\DAL\\Repos\\MealIngredientRepo.cs",
+              "RelativeToolTip": "DAL\\Repos\\MealIngredientRepo.cs",
+              "ViewState": "AgIAADYAAAAAAAAAAAAQwDYAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-08T12:14:33.576Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "IngredientRepo.cs",
+              "DocumentMoniker": "D:\\University Files\\9th Semester\\ASP .NET\\Lab Works\\FitnessMealPlannerAPI\\DAL\\Repos\\IngredientRepo.cs",
+              "RelativeDocumentMoniker": "DAL\\Repos\\IngredientRepo.cs",
+              "ToolTip": "D:\\University Files\\9th Semester\\ASP .NET\\Lab Works\\FitnessMealPlannerAPI\\DAL\\Repos\\IngredientRepo.cs",
+              "RelativeToolTip": "DAL\\Repos\\IngredientRepo.cs",
+              "ViewState": "AgIAACIAAAAAAAAAAAA9wDUAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-08T12:05:41.195Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "IUserRepo.cs",
+              "DocumentMoniker": "D:\\University Files\\9th Semester\\ASP .NET\\Lab Works\\FitnessMealPlannerAPI\\DAL\\Interfaces\\IUserRepo.cs",
+              "RelativeDocumentMoniker": "DAL\\Interfaces\\IUserRepo.cs",
+              "ToolTip": "D:\\University Files\\9th Semester\\ASP .NET\\Lab Works\\FitnessMealPlannerAPI\\DAL\\Interfaces\\IUserRepo.cs",
+              "RelativeToolTip": "DAL\\Interfaces\\IUserRepo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-08T13:07:04.906Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "IUserPreferenceRepo.cs",
+              "DocumentMoniker": "D:\\University Files\\9th Semester\\ASP .NET\\Lab Works\\FitnessMealPlannerAPI\\DAL\\Interfaces\\IUserPreferenceRepo.cs",
+              "RelativeDocumentMoniker": "DAL\\Interfaces\\IUserPreferenceRepo.cs",
+              "ToolTip": "D:\\University Files\\9th Semester\\ASP .NET\\Lab Works\\FitnessMealPlannerAPI\\DAL\\Interfaces\\IUserPreferenceRepo.cs",
+              "RelativeToolTip": "DAL\\Interfaces\\IUserPreferenceRepo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-08T13:16:50.164Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "IUserMealLogRepo.cs",
+              "DocumentMoniker": "D:\\University Files\\9th Semester\\ASP .NET\\Lab Works\\FitnessMealPlannerAPI\\DAL\\Interfaces\\IUserMealLogRepo.cs",
+              "RelativeDocumentMoniker": "DAL\\Interfaces\\IUserMealLogRepo.cs",
+              "ToolTip": "D:\\University Files\\9th Semester\\ASP .NET\\Lab Works\\FitnessMealPlannerAPI\\DAL\\Interfaces\\IUserMealLogRepo.cs",
+              "RelativeToolTip": "DAL\\Interfaces\\IUserMealLogRepo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-08T13:16:00.548Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "IRepo.cs",
+              "DocumentMoniker": "D:\\University Files\\9th Semester\\ASP .NET\\Lab Works\\FitnessMealPlannerAPI\\DAL\\Interfaces\\IRepo.cs",
+              "RelativeDocumentMoniker": "DAL\\Interfaces\\IRepo.cs",
+              "ToolTip": "D:\\University Files\\9th Semester\\ASP .NET\\Lab Works\\FitnessMealPlannerAPI\\DAL\\Interfaces\\IRepo.cs",
+              "RelativeToolTip": "DAL\\Interfaces\\IRepo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-08T10:28:17.319Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "IReminderRepo.cs",
+              "DocumentMoniker": "D:\\University Files\\9th Semester\\ASP .NET\\Lab Works\\FitnessMealPlannerAPI\\DAL\\Interfaces\\IReminderRepo.cs",
+              "RelativeDocumentMoniker": "DAL\\Interfaces\\IReminderRepo.cs",
+              "ToolTip": "D:\\University Files\\9th Semester\\ASP .NET\\Lab Works\\FitnessMealPlannerAPI\\DAL\\Interfaces\\IReminderRepo.cs",
+              "RelativeToolTip": "DAL\\Interfaces\\IReminderRepo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-08T13:17:39.427Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "IMealSearchRepo.cs",
+              "DocumentMoniker": "D:\\University Files\\9th Semester\\ASP .NET\\Lab Works\\FitnessMealPlannerAPI\\DAL\\Interfaces\\IMealSearchRepo.cs",
+              "RelativeDocumentMoniker": "DAL\\Interfaces\\IMealSearchRepo.cs",
+              "ToolTip": "D:\\University Files\\9th Semester\\ASP .NET\\Lab Works\\FitnessMealPlannerAPI\\DAL\\Interfaces\\IMealSearchRepo.cs",
+              "RelativeToolTip": "DAL\\Interfaces\\IMealSearchRepo.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAUwA8AAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-08T13:35:41.236Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "IMealRecommendationRepo.cs",
+              "DocumentMoniker": "D:\\University Files\\9th Semester\\ASP .NET\\Lab Works\\FitnessMealPlannerAPI\\DAL\\Interfaces\\IMealRecommendationRepo.cs",
+              "RelativeDocumentMoniker": "DAL\\Interfaces\\IMealRecommendationRepo.cs",
+              "ToolTip": "D:\\University Files\\9th Semester\\ASP .NET\\Lab Works\\FitnessMealPlannerAPI\\DAL\\Interfaces\\IMealRecommendationRepo.cs",
+              "RelativeToolTip": "DAL\\Interfaces\\IMealRecommendationRepo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAABMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-09T05:04:50.764Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "IMealPlanRepo.cs",
+              "DocumentMoniker": "D:\\University Files\\9th Semester\\ASP .NET\\Lab Works\\FitnessMealPlannerAPI\\DAL\\Interfaces\\IMealPlanRepo.cs",
+              "RelativeDocumentMoniker": "DAL\\Interfaces\\IMealPlanRepo.cs",
+              "ToolTip": "D:\\University Files\\9th Semester\\ASP .NET\\Lab Works\\FitnessMealPlannerAPI\\DAL\\Interfaces\\IMealPlanRepo.cs",
+              "RelativeToolTip": "DAL\\Interfaces\\IMealPlanRepo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-08T13:14:32.37Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "IMealPlanGeneratorRepo.cs",
+              "DocumentMoniker": "D:\\University Files\\9th Semester\\ASP .NET\\Lab Works\\FitnessMealPlannerAPI\\DAL\\Interfaces\\IMealPlanGeneratorRepo.cs",
+              "RelativeDocumentMoniker": "DAL\\Interfaces\\IMealPlanGeneratorRepo.cs",
+              "ToolTip": "D:\\University Files\\9th Semester\\ASP .NET\\Lab Works\\FitnessMealPlannerAPI\\DAL\\Interfaces\\IMealPlanGeneratorRepo.cs",
+              "RelativeToolTip": "DAL\\Interfaces\\IMealPlanGeneratorRepo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAABQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-09T16:04:54.128Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "IAuth.cs",
+              "DocumentMoniker": "D:\\University Files\\9th Semester\\ASP .NET\\Lab Works\\FitnessMealPlannerAPI\\DAL\\Interfaces\\IAuth.cs",
+              "RelativeDocumentMoniker": "DAL\\Interfaces\\IAuth.cs",
+              "ToolTip": "D:\\University Files\\9th Semester\\ASP .NET\\Lab Works\\FitnessMealPlannerAPI\\DAL\\Interfaces\\IAuth.cs",
+              "RelativeToolTip": "DAL\\Interfaces\\IAuth.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-10T09:49:48.979Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "MealLogService.cs",
+              "DocumentMoniker": "D:\\University Files\\9th Semester\\ASP .NET\\Lab Works\\FitnessMealPlannerAPI\\BLL\\Services\\MealLogService.cs",
+              "RelativeDocumentMoniker": "BLL\\Services\\MealLogService.cs",
+              "ToolTip": "D:\\University Files\\9th Semester\\ASP .NET\\Lab Works\\FitnessMealPlannerAPI\\BLL\\Services\\MealLogService.cs",
+              "RelativeToolTip": "BLL\\Services\\MealLogService.cs",
+              "ViewState": "AgIAADQAAAAAAAAAAAAmwGwAAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-09T08:47:15.136Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "MapperHelper.cs",
+              "DocumentMoniker": "D:\\University Files\\9th Semester\\ASP .NET\\Lab Works\\FitnessMealPlannerAPI\\BLL\\Helper\\MapperHelper.cs",
+              "RelativeDocumentMoniker": "BLL\\Helper\\MapperHelper.cs",
+              "ToolTip": "D:\\University Files\\9th Semester\\ASP .NET\\Lab Works\\FitnessMealPlannerAPI\\BLL\\Helper\\MapperHelper.cs",
+              "RelativeToolTip": "BLL\\Helper\\MapperHelper.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-11T20:00:54.009Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "HashPassHelper.cs",
+              "DocumentMoniker": "D:\\University Files\\9th Semester\\ASP .NET\\Lab Works\\FitnessMealPlannerAPI\\BLL\\Helper\\HashPassHelper.cs",
+              "RelativeDocumentMoniker": "BLL\\Helper\\HashPassHelper.cs",
+              "ToolTip": "D:\\University Files\\9th Semester\\ASP .NET\\Lab Works\\FitnessMealPlannerAPI\\BLL\\Helper\\HashPassHelper.cs",
+              "RelativeToolTip": "BLL\\Helper\\HashPassHelper.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAowCMAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-11T07:48:56.141Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "UserPreferenceDTO.cs",
+              "DocumentMoniker": "D:\\University Files\\9th Semester\\ASP .NET\\Lab Works\\FitnessMealPlannerAPI\\BLL\\DTOs\\UserPreferenceDTO.cs",
+              "RelativeDocumentMoniker": "BLL\\DTOs\\UserPreferenceDTO.cs",
+              "ToolTip": "D:\\University Files\\9th Semester\\ASP .NET\\Lab Works\\FitnessMealPlannerAPI\\BLL\\DTOs\\UserPreferenceDTO.cs",
+              "RelativeToolTip": "BLL\\DTOs\\UserPreferenceDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-11T11:25:21.578Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "UserMealLogDTO.cs",
+              "DocumentMoniker": "D:\\University Files\\9th Semester\\ASP .NET\\Lab Works\\FitnessMealPlannerAPI\\BLL\\DTOs\\UserMealLogDTO.cs",
+              "RelativeDocumentMoniker": "BLL\\DTOs\\UserMealLogDTO.cs",
+              "ToolTip": "D:\\University Files\\9th Semester\\ASP .NET\\Lab Works\\FitnessMealPlannerAPI\\BLL\\DTOs\\UserMealLogDTO.cs",
+              "RelativeToolTip": "BLL\\DTOs\\UserMealLogDTO.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABEAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-09T08:43:46.051Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "UserDTO.cs",
+              "DocumentMoniker": "D:\\University Files\\9th Semester\\ASP .NET\\Lab Works\\FitnessMealPlannerAPI\\BLL\\DTOs\\UserDTO.cs",
+              "RelativeDocumentMoniker": "BLL\\DTOs\\UserDTO.cs",
+              "ToolTip": "D:\\University Files\\9th Semester\\ASP .NET\\Lab Works\\FitnessMealPlannerAPI\\BLL\\DTOs\\UserDTO.cs",
+              "RelativeToolTip": "BLL\\DTOs\\UserDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-11T07:49:50.192Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "TokenDTO.cs",
+              "DocumentMoniker": "D:\\University Files\\9th Semester\\ASP .NET\\Lab Works\\FitnessMealPlannerAPI\\BLL\\DTOs\\TokenDTO.cs",
+              "RelativeDocumentMoniker": "BLL\\DTOs\\TokenDTO.cs",
+              "ToolTip": "D:\\University Files\\9th Semester\\ASP .NET\\Lab Works\\FitnessMealPlannerAPI\\BLL\\DTOs\\TokenDTO.cs",
+              "RelativeToolTip": "BLL\\DTOs\\TokenDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-10T12:29:17.463Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "ReminderDTO.cs",
+              "DocumentMoniker": "D:\\University Files\\9th Semester\\ASP .NET\\Lab Works\\FitnessMealPlannerAPI\\BLL\\DTOs\\ReminderDTO.cs",
+              "RelativeDocumentMoniker": "BLL\\DTOs\\ReminderDTO.cs",
+              "ToolTip": "D:\\University Files\\9th Semester\\ASP .NET\\Lab Works\\FitnessMealPlannerAPI\\BLL\\DTOs\\ReminderDTO.cs",
+              "RelativeToolTip": "BLL\\DTOs\\ReminderDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-09T13:20:38.401Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "MealRecommendationDTO.cs",
+              "DocumentMoniker": "D:\\University Files\\9th Semester\\ASP .NET\\Lab Works\\FitnessMealPlannerAPI\\BLL\\DTOs\\MealRecommendationDTO.cs",
+              "RelativeDocumentMoniker": "BLL\\DTOs\\MealRecommendationDTO.cs",
+              "ToolTip": "D:\\University Files\\9th Semester\\ASP .NET\\Lab Works\\FitnessMealPlannerAPI\\BLL\\DTOs\\MealRecommendationDTO.cs",
+              "RelativeToolTip": "BLL\\DTOs\\MealRecommendationDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-09T06:00:22.62Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "MealPlanItemDTO.cs",
+              "DocumentMoniker": "D:\\University Files\\9th Semester\\ASP .NET\\Lab Works\\FitnessMealPlannerAPI\\BLL\\DTOs\\MealPlanItemDTO.cs",
+              "RelativeDocumentMoniker": "BLL\\DTOs\\MealPlanItemDTO.cs",
+              "ToolTip": "D:\\University Files\\9th Semester\\ASP .NET\\Lab Works\\FitnessMealPlannerAPI\\BLL\\DTOs\\MealPlanItemDTO.cs",
+              "RelativeToolTip": "BLL\\DTOs\\MealPlanItemDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-09T16:26:29.613Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "MealDTO.cs",
+              "DocumentMoniker": "D:\\University Files\\9th Semester\\ASP .NET\\Lab Works\\FitnessMealPlannerAPI\\BLL\\DTOs\\MealDTO.cs",
+              "RelativeDocumentMoniker": "BLL\\DTOs\\MealDTO.cs",
+              "ToolTip": "D:\\University Files\\9th Semester\\ASP .NET\\Lab Works\\FitnessMealPlannerAPI\\BLL\\DTOs\\MealDTO.cs",
+              "RelativeToolTip": "BLL\\DTOs\\MealDTO.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAAAA4AAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-08T14:20:32.685Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "MealPlanDTO.cs",
+              "DocumentMoniker": "D:\\University Files\\9th Semester\\ASP .NET\\Lab Works\\FitnessMealPlannerAPI\\BLL\\DTOs\\MealPlanDTO.cs",
+              "RelativeDocumentMoniker": "BLL\\DTOs\\MealPlanDTO.cs",
+              "ToolTip": "D:\\University Files\\9th Semester\\ASP .NET\\Lab Works\\FitnessMealPlannerAPI\\BLL\\DTOs\\MealPlanDTO.cs",
+              "RelativeToolTip": "BLL\\DTOs\\MealPlanDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-09T16:25:53.501Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "IngredientDTO.cs",
+              "DocumentMoniker": "D:\\University Files\\9th Semester\\ASP .NET\\Lab Works\\FitnessMealPlannerAPI\\BLL\\DTOs\\IngredientDTO.cs",
+              "RelativeDocumentMoniker": "BLL\\DTOs\\IngredientDTO.cs",
+              "ToolTip": "D:\\University Files\\9th Semester\\ASP .NET\\Lab Works\\FitnessMealPlannerAPI\\BLL\\DTOs\\IngredientDTO.cs",
+              "RelativeToolTip": "BLL\\DTOs\\IngredientDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-08T14:23:05.357Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "GeneratedMealPlanDTO.cs",
+              "DocumentMoniker": "D:\\University Files\\9th Semester\\ASP .NET\\Lab Works\\FitnessMealPlannerAPI\\BLL\\DTOs\\GeneratedMealPlanDTO.cs",
+              "RelativeDocumentMoniker": "BLL\\DTOs\\GeneratedMealPlanDTO.cs",
+              "ToolTip": "D:\\University Files\\9th Semester\\ASP .NET\\Lab Works\\FitnessMealPlannerAPI\\BLL\\DTOs\\GeneratedMealPlanDTO.cs",
+              "RelativeToolTip": "BLL\\DTOs\\GeneratedMealPlanDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-09T19:14:02.213Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "DailySummaryDTO.cs",
+              "DocumentMoniker": "D:\\University Files\\9th Semester\\ASP .NET\\Lab Works\\FitnessMealPlannerAPI\\BLL\\DTOs\\DailySummaryDTO.cs",
+              "RelativeDocumentMoniker": "BLL\\DTOs\\DailySummaryDTO.cs",
+              "ToolTip": "D:\\University Files\\9th Semester\\ASP .NET\\Lab Works\\FitnessMealPlannerAPI\\BLL\\DTOs\\DailySummaryDTO.cs",
+              "RelativeToolTip": "BLL\\DTOs\\DailySummaryDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-09T08:44:38.675Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "UserPreferenceService.cs",
+              "DocumentMoniker": "D:\\University Files\\9th Semester\\ASP .NET\\Lab Works\\FitnessMealPlannerAPI\\BLL\\Services\\UserPreferenceService.cs",
+              "RelativeDocumentMoniker": "BLL\\Services\\UserPreferenceService.cs",
+              "ToolTip": "D:\\University Files\\9th Semester\\ASP .NET\\Lab Works\\FitnessMealPlannerAPI\\BLL\\Services\\UserPreferenceService.cs",
+              "RelativeToolTip": "BLL\\Services\\UserPreferenceService.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAB8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-11T11:29:01.245Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "UserService.cs",
+              "DocumentMoniker": "D:\\University Files\\9th Semester\\ASP .NET\\Lab Works\\FitnessMealPlannerAPI\\BLL\\Services\\UserService.cs",
+              "RelativeDocumentMoniker": "BLL\\Services\\UserService.cs",
+              "ToolTip": "D:\\University Files\\9th Semester\\ASP .NET\\Lab Works\\FitnessMealPlannerAPI\\BLL\\Services\\UserService.cs",
+              "RelativeToolTip": "BLL\\Services\\UserService.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAuwAwAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-11T08:13:08.47Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "DataAccessFactory.cs",
+              "DocumentMoniker": "D:\\University Files\\9th Semester\\ASP .NET\\Lab Works\\FitnessMealPlannerAPI\\DAL\\DataAccessFactory.cs",
+              "RelativeDocumentMoniker": "DAL\\DataAccessFactory.cs",
+              "ToolTip": "D:\\University Files\\9th Semester\\ASP .NET\\Lab Works\\FitnessMealPlannerAPI\\DAL\\DataAccessFactory.cs",
+              "RelativeToolTip": "DAL\\DataAccessFactory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-08T13:51:19.188Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "MealRecommendationService.cs",
+              "DocumentMoniker": "D:\\University Files\\9th Semester\\ASP .NET\\Lab Works\\FitnessMealPlannerAPI\\BLL\\Services\\MealRecommendationService.cs",
+              "RelativeDocumentMoniker": "BLL\\Services\\MealRecommendationService.cs",
+              "ToolTip": "D:\\University Files\\9th Semester\\ASP .NET\\Lab Works\\FitnessMealPlannerAPI\\BLL\\Services\\MealRecommendationService.cs",
+              "RelativeToolTip": "BLL\\Services\\MealRecommendationService.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAswBMAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-09T06:02:39.954Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 54,
+              "Title": "MealSearchService.cs",
+              "DocumentMoniker": "D:\\University Files\\9th Semester\\ASP .NET\\Lab Works\\FitnessMealPlannerAPI\\BLL\\Services\\MealSearchService.cs",
+              "RelativeDocumentMoniker": "BLL\\Services\\MealSearchService.cs",
+              "ToolTip": "D:\\University Files\\9th Semester\\ASP .NET\\Lab Works\\FitnessMealPlannerAPI\\BLL\\Services\\MealSearchService.cs",
+              "RelativeToolTip": "BLL\\Services\\MealSearchService.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABkAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-08T14:41:01.009Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 55,
+              "Title": "ReminderService.cs",
+              "DocumentMoniker": "D:\\University Files\\9th Semester\\ASP .NET\\Lab Works\\FitnessMealPlannerAPI\\BLL\\Services\\ReminderService.cs",
+              "RelativeDocumentMoniker": "BLL\\Services\\ReminderService.cs",
+              "ToolTip": "D:\\University Files\\9th Semester\\ASP .NET\\Lab Works\\FitnessMealPlannerAPI\\BLL\\Services\\ReminderService.cs",
+              "RelativeToolTip": "BLL\\Services\\ReminderService.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAYwDcAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-09T13:21:42.975Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 56,
+              "Title": "packages.config",
+              "DocumentMoniker": "D:\\University Files\\9th Semester\\ASP .NET\\Lab Works\\FitnessMealPlannerAPI\\DAL\\packages.config",
+              "RelativeDocumentMoniker": "DAL\\packages.config",
+              "ToolTip": "D:\\University Files\\9th Semester\\ASP .NET\\Lab Works\\FitnessMealPlannerAPI\\DAL\\packages.config",
+              "RelativeToolTip": "DAL\\packages.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2025-10-11T20:19:43.273Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 57,
+              "Title": "Reminder.cs",
+              "DocumentMoniker": "D:\\University Files\\9th Semester\\ASP .NET\\Lab Works\\FitnessMealPlannerAPI\\DAL\\Models\\Reminder.cs",
+              "RelativeDocumentMoniker": "DAL\\Models\\Reminder.cs",
+              "ToolTip": "D:\\University Files\\9th Semester\\ASP .NET\\Lab Works\\FitnessMealPlannerAPI\\DAL\\Models\\Reminder.cs",
+              "RelativeToolTip": "DAL\\Models\\Reminder.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAkwAUAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-24T20:31:50.6Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 58,
+              "Title": "UserMealLog.cs",
+              "DocumentMoniker": "D:\\University Files\\9th Semester\\ASP .NET\\Lab Works\\FitnessMealPlannerAPI\\DAL\\Models\\UserMealLog.cs",
+              "RelativeDocumentMoniker": "DAL\\Models\\UserMealLog.cs",
+              "ToolTip": "D:\\University Files\\9th Semester\\ASP .NET\\Lab Works\\FitnessMealPlannerAPI\\DAL\\Models\\UserMealLog.cs",
+              "RelativeToolTip": "DAL\\Models\\UserMealLog.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAiwCIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-11T11:45:35.983Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 59,
+              "Title": "TokenService.cs",
+              "DocumentMoniker": "D:\\University Files\\9th Semester\\ASP .NET\\Lab Works\\FitnessMealPlannerAPI\\BLL\\Services\\TokenService.cs",
+              "RelativeDocumentMoniker": "BLL\\Services\\TokenService.cs",
+              "ToolTip": "D:\\University Files\\9th Semester\\ASP .NET\\Lab Works\\FitnessMealPlannerAPI\\BLL\\Services\\TokenService.cs",
+              "RelativeToolTip": "BLL\\Services\\TokenService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-10T12:30:54.505Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 60,
+              "Title": "Logged.cs",
+              "DocumentMoniker": "D:\\University Files\\9th Semester\\ASP .NET\\Lab Works\\FitnessMealPlannerAPI\\PresentationLayer\\AuthCheck\\Logged.cs",
+              "RelativeDocumentMoniker": "PresentationLayer\\AuthCheck\\Logged.cs",
+              "ToolTip": "D:\\University Files\\9th Semester\\ASP .NET\\Lab Works\\FitnessMealPlannerAPI\\PresentationLayer\\AuthCheck\\Logged.cs",
+              "RelativeToolTip": "PresentationLayer\\AuthCheck\\Logged.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-10T12:31:53.004Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 62,
+              "Title": "Web.config",
+              "DocumentMoniker": "D:\\University Files\\9th Semester\\ASP .NET\\Lab Works\\FitnessMealPlannerAPI\\PresentationLayer\\Web.config",
+              "RelativeDocumentMoniker": "PresentationLayer\\Web.config",
+              "ToolTip": "D:\\University Files\\9th Semester\\ASP .NET\\Lab Works\\FitnessMealPlannerAPI\\PresentationLayer\\Web.config",
+              "RelativeToolTip": "PresentationLayer\\Web.config",
+              "ViewState": "AgIAACwAAAAAAAAAAAAAAD4AAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2025-10-08T16:19:24.072Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 61,
+              "Title": "Login.cs",
+              "DocumentMoniker": "D:\\University Files\\9th Semester\\ASP .NET\\Lab Works\\FitnessMealPlannerAPI\\PresentationLayer\\Models\\Login.cs",
+              "RelativeDocumentMoniker": "PresentationLayer\\Models\\Login.cs",
+              "ToolTip": "D:\\University Files\\9th Semester\\ASP .NET\\Lab Works\\FitnessMealPlannerAPI\\PresentationLayer\\Models\\Login.cs",
+              "RelativeToolTip": "PresentationLayer\\Models\\Login.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-11T12:55:30.86Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 63,
+              "Title": "MealPlannerDbContext.cs",
+              "DocumentMoniker": "D:\\University Files\\9th Semester\\ASP .NET\\Lab Works\\FitnessMealPlannerAPI\\DAL\\Models\\MealPlannerDbContext.cs",
+              "RelativeDocumentMoniker": "DAL\\Models\\MealPlannerDbContext.cs",
+              "ToolTip": "D:\\University Files\\9th Semester\\ASP .NET\\Lab Works\\FitnessMealPlannerAPI\\DAL\\Models\\MealPlannerDbContext.cs",
+              "RelativeToolTip": "DAL\\Models\\MealPlannerDbContext.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAAAC8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T14:01:30.374Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 64,
+              "Title": "UserPreference.cs",
+              "DocumentMoniker": "D:\\University Files\\9th Semester\\ASP .NET\\Lab Works\\FitnessMealPlannerAPI\\DAL\\Models\\UserPreference.cs",
+              "RelativeDocumentMoniker": "DAL\\Models\\UserPreference.cs",
+              "ToolTip": "D:\\University Files\\9th Semester\\ASP .NET\\Lab Works\\FitnessMealPlannerAPI\\DAL\\Models\\UserPreference.cs",
+              "RelativeToolTip": "DAL\\Models\\UserPreference.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-24T20:31:14.634Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 65,
+              "Title": "User.cs",
+              "DocumentMoniker": "D:\\University Files\\9th Semester\\ASP .NET\\Lab Works\\FitnessMealPlannerAPI\\DAL\\Models\\User.cs",
+              "RelativeDocumentMoniker": "DAL\\Models\\User.cs",
+              "ToolTip": "D:\\University Files\\9th Semester\\ASP .NET\\Lab Works\\FitnessMealPlannerAPI\\DAL\\Models\\User.cs",
+              "RelativeToolTip": "DAL\\Models\\User.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAA3wCYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-24T18:57:59.193Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 66,
+              "Title": "Token.cs",
+              "DocumentMoniker": "D:\\University Files\\9th Semester\\ASP .NET\\Lab Works\\FitnessMealPlannerAPI\\DAL\\Models\\Token.cs",
+              "RelativeDocumentMoniker": "DAL\\Models\\Token.cs",
+              "ToolTip": "D:\\University Files\\9th Semester\\ASP .NET\\Lab Works\\FitnessMealPlannerAPI\\DAL\\Models\\Token.cs",
+              "RelativeToolTip": "DAL\\Models\\Token.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-10T09:48:22.044Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 67,
+              "Title": "MealPlanItem.cs",
+              "DocumentMoniker": "D:\\University Files\\9th Semester\\ASP .NET\\Lab Works\\FitnessMealPlannerAPI\\DAL\\Models\\MealPlanItem.cs",
+              "RelativeDocumentMoniker": "DAL\\Models\\MealPlanItem.cs",
+              "ToolTip": "D:\\University Files\\9th Semester\\ASP .NET\\Lab Works\\FitnessMealPlannerAPI\\DAL\\Models\\MealPlanItem.cs",
+              "RelativeToolTip": "DAL\\Models\\MealPlanItem.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAkwCAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-24T20:17:18.982Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 68,
+              "Title": "MealPlan.cs",
+              "DocumentMoniker": "D:\\University Files\\9th Semester\\ASP .NET\\Lab Works\\FitnessMealPlannerAPI\\DAL\\Models\\MealPlan.cs",
+              "RelativeDocumentMoniker": "DAL\\Models\\MealPlan.cs",
+              "ToolTip": "D:\\University Files\\9th Semester\\ASP .NET\\Lab Works\\FitnessMealPlannerAPI\\DAL\\Models\\MealPlan.cs",
+              "RelativeToolTip": "DAL\\Models\\MealPlan.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-24T20:14:20.505Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 69,
+              "Title": "MealIngredient.cs",
+              "DocumentMoniker": "D:\\University Files\\9th Semester\\ASP .NET\\Lab Works\\FitnessMealPlannerAPI\\DAL\\Models\\MealIngredient.cs",
+              "RelativeDocumentMoniker": "DAL\\Models\\MealIngredient.cs",
+              "ToolTip": "D:\\University Files\\9th Semester\\ASP .NET\\Lab Works\\FitnessMealPlannerAPI\\DAL\\Models\\MealIngredient.cs",
+              "RelativeToolTip": "DAL\\Models\\MealIngredient.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAkwB0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-24T20:09:40.836Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 70,
+              "Title": "Meal.cs",
+              "DocumentMoniker": "D:\\University Files\\9th Semester\\ASP .NET\\Lab Works\\FitnessMealPlannerAPI\\DAL\\Models\\Meal.cs",
+              "RelativeDocumentMoniker": "DAL\\Models\\Meal.cs",
+              "ToolTip": "D:\\University Files\\9th Semester\\ASP .NET\\Lab Works\\FitnessMealPlannerAPI\\DAL\\Models\\Meal.cs",
+              "RelativeToolTip": "DAL\\Models\\Meal.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAiwCIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-24T19:54:29.341Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 71,
+              "Title": "Ingredient.cs",
+              "DocumentMoniker": "D:\\University Files\\9th Semester\\ASP .NET\\Lab Works\\FitnessMealPlannerAPI\\DAL\\Models\\Ingredient.cs",
+              "RelativeDocumentMoniker": "DAL\\Models\\Ingredient.cs",
+              "ToolTip": "D:\\University Files\\9th Semester\\ASP .NET\\Lab Works\\FitnessMealPlannerAPI\\DAL\\Models\\Ingredient.cs",
+              "RelativeToolTip": "DAL\\Models\\Ingredient.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-24T20:07:52.266Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 72,
+              "Title": "202510111148147_final.cs",
+              "DocumentMoniker": "D:\\University Files\\9th Semester\\ASP .NET\\Lab Works\\FitnessMealPlannerAPI\\DAL\\Migrations\\202510111148147_final.cs",
+              "RelativeDocumentMoniker": "DAL\\Migrations\\202510111148147_final.cs",
+              "ToolTip": "D:\\University Files\\9th Semester\\ASP .NET\\Lab Works\\FitnessMealPlannerAPI\\DAL\\Migrations\\202510111148147_final.cs",
+              "RelativeToolTip": "DAL\\Migrations\\202510111148147_final.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-11T11:48:22.368Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 74,
+              "Title": "Configuration.cs",
+              "DocumentMoniker": "D:\\University Files\\9th Semester\\ASP .NET\\Lab Works\\FitnessMealPlannerAPI\\DAL\\Migrations\\Configuration.cs",
+              "RelativeDocumentMoniker": "DAL\\Migrations\\Configuration.cs",
+              "ToolTip": "D:\\University Files\\9th Semester\\ASP .NET\\Lab Works\\FitnessMealPlannerAPI\\DAL\\Migrations\\Configuration.cs",
+              "RelativeToolTip": "DAL\\Migrations\\Configuration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEIAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T15:53:56.337Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 73,
+              "Title": "202510091543058_InitialCreate.cs",
+              "DocumentMoniker": "D:\\University Files\\9th Semester\\ASP .NET\\Lab Works\\FitnessMealPlannerAPI\\DAL\\Migrations\\202510091543058_InitialCreate.cs",
+              "RelativeDocumentMoniker": "DAL\\Migrations\\202510091543058_InitialCreate.cs",
+              "ToolTip": "D:\\University Files\\9th Semester\\ASP .NET\\Lab Works\\FitnessMealPlannerAPI\\DAL\\Migrations\\202510091543058_InitialCreate.cs",
+              "RelativeToolTip": "DAL\\Migrations\\202510091543058_InitialCreate.cs",
+              "ViewState": "AgIAAJ4AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-09T15:43:21.287Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 75,
+              "Title": "202510101224555_AddTokenTable.cs",
+              "DocumentMoniker": "D:\\University Files\\9th Semester\\ASP .NET\\Lab Works\\FitnessMealPlannerAPI\\DAL\\Migrations\\202510101224555_AddTokenTable.cs",
+              "RelativeDocumentMoniker": "DAL\\Migrations\\202510101224555_AddTokenTable.cs",
+              "ToolTip": "D:\\University Files\\9th Semester\\ASP .NET\\Lab Works\\FitnessMealPlannerAPI\\DAL\\Migrations\\202510101224555_AddTokenTable.cs",
+              "RelativeToolTip": "DAL\\Migrations\\202510101224555_AddTokenTable.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-10T12:25:04.193Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 76,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "D:\\University Files\\9th Semester\\ASP .NET\\Lab Works\\FitnessMealPlannerAPI\\BLL\\Class1.cs",
+              "RelativeDocumentMoniker": "BLL\\Class1.cs",
+              "ToolTip": "D:\\University Files\\9th Semester\\ASP .NET\\Lab Works\\FitnessMealPlannerAPI\\BLL\\Class1.cs",
+              "RelativeToolTip": "BLL\\Class1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-24T06:40:34.093Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 77,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "D:\\University Files\\9th Semester\\ASP .NET\\Lab Works\\FitnessMealPlannerAPI\\DAL\\Class1.cs",
+              "RelativeDocumentMoniker": "DAL\\Class1.cs",
+              "ToolTip": "D:\\University Files\\9th Semester\\ASP .NET\\Lab Works\\FitnessMealPlannerAPI\\DAL\\Class1.cs",
+              "RelativeToolTip": "DAL\\Class1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-24T07:00:55.459Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

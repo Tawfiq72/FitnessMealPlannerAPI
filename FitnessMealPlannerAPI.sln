@@ -1,0 +1,37 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36301.6
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BLL", "BLL\BLL.csproj", "{53FB3F0E-75F3-4079-B42A-E8548E2CBAE6}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DAL", "DAL\DAL.csproj", "{14AB0DC6-A56F-485C-AB05-9292F030B896}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PresentationLayer", "PresentationLayer\PresentationLayer.csproj", "{966167E3-5DDD-414C-BE36-3AB8F5D29DDE}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{53FB3F0E-75F3-4079-B42A-E8548E2CBAE6}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{53FB3F0E-75F3-4079-B42A-E8548E2CBAE6}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{53FB3F0E-75F3-4079-B42A-E8548E2CBAE6}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{53FB3F0E-75F3-4079-B42A-E8548E2CBAE6}.Release|Any CPU.Build.0 = Release|Any CPU
+		{14AB0DC6-A56F-485C-AB05-9292F030B896}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{14AB0DC6-A56F-485C-AB05-9292F030B896}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{14AB0DC6-A56F-485C-AB05-9292F030B896}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{14AB0DC6-A56F-485C-AB05-9292F030B896}.Release|Any CPU.Build.0 = Release|Any CPU
+		{966167E3-5DDD-414C-BE36-3AB8F5D29DDE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{966167E3-5DDD-414C-BE36-3AB8F5D29DDE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{966167E3-5DDD-414C-BE36-3AB8F5D29DDE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{966167E3-5DDD-414C-BE36-3AB8F5D29DDE}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {8D9C43FF-05C7-4993-9112-B83200DB0F09}
+	EndGlobalSection
+EndGlobal
